@@ -24,20 +24,6 @@ _You can see [here](https://github.com/yahoojapan/chmpx/tree/master/tests) for s
 _If you do not specify both -conf and -json option, CHMPX checks CHMCONFFILE or CHMJSONCONF environments._  
 _If there is not any option and environment for configuration, you can not run CHMPX program with error._
 
-## Environments
-CHMPX program and library loads some environments at start.
-
-- CHMDBGMODE  
-Specify the level of output message. The level value is silent, err, wan, info or dump.
-- CHMDBGFILE  
-Specify the file path which the output message puts.
-- CHMCONFFILE  
-Specify the configuration file(formatted by INI, YAML, JSON).
-- CHMJSONCONF  
-Specify the configuration by JSON string.
-
-_If same configuration is set by the CHMPX program startup option, CHMPX library API, these environment variables are ignored._
-
 ## Start CHMPX program
 To start the CHMPX program, do as follows.
  ```
