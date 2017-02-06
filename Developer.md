@@ -1,6 +1,6 @@
 <!-- -----------------------------------------------------------　-->
 
-# For developer [![To Japanese](https://github.com/yahoojapan/chmpx/wiki/images/en.png)](https://github.com/yahoojapan/chmpx/wiki/Developer_jpn)
+# For developer [![To Japanese](../wiki/images/en.png)](Developer_jpn)
 
 #### [C API](#CAPI)
 [Debug family(C I/F)](#DEBUG)  
@@ -16,8 +16,6 @@
 [Debug family(C/C++ I/F)](#CPPDEBUG)  
 [ChmCntrl Class](#CHMCNTRL)  
 [chmstream(ichmstream、ochmstream) Class](#CHMSTREAM)  
-
-#### [Tools](#TOOLS)  
 
 <!-- -----------------------------------------------------------　-->
 *** 
@@ -913,15 +911,3 @@ ChmCntrl* pchmpx = new ChmCntrl();
 <!-- -----------------------------------------------------------　-->
 <!-- -----------------------------------------------------------　-->
 <!-- -----------------------------------------------------------　-->
-*** 
-
-## <a name="TOOLS"> Tools
-CHMPX is provided by the CHMPX program and the tools listed below for the cluster.
-
-- chmpxstatus  
-For checking the status of server node and slave node of CHMPX cluster.
-- chmconftest  
-For load test of the configuration set to CHMPX and displaying results.
-- chmpxbench  
- is bench tool for measuring communication between CHMPX cluster and slave node.
-
