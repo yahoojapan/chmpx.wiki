@@ -10,7 +10,7 @@ $ sudo aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fake
 
  - Fedora / CentOS
  ```
-$ sudo yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool openssl-devel libyaml-devel
+$ sudo yum install git-core gcc-c++ make libtool openssl-devel libyaml-devel
  ```
 
 1. Clone source codes from Github
