@@ -128,8 +128,8 @@ Specify minimum SSL/TLS protocol version number by following values. If this val
 When performing SSL communication, specify whether to check the client certificate of the connection source (on or off). This value will be the value used for the node without SSL_VERIFY_PEER specification in the SVRNODE/SLVNODE section.
 - CAPATH  
 For SSL communication, specify the file path or directory path of the CA certificate. This value will be the value used for the node without the CAPATH specification in the SVRNODE/SLVNODE section.
-- NSSDB_DIR
-When CHMPX is linked NSS library, you can specify this for NSSDB directory path. If this is not specified, /usr/pki/nssdb is used as default. This value can be specified only at GLOBAL section.
+- NSSDB_DIR  
+When CHMPX is linked NSS library, you can specify this for NSSDB directory path. If this is not specified, /usr/pki/nssdb is used as default(or using the directory path specified by NSS_DIR environment). This value can be specified only at GLOBAL section.
 - SERVER_CERT  
 For SSL communication, specify the file path of the server certificate. This value will be the value used for the node without the SERVER_CERT specification in the SVRNODE/SLVNODE section.
 - SERVER_PRIKEY  
