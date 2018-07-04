@@ -116,10 +116,20 @@ If this item is OFF, you can manually enter the service provision state by using
 Specify the timeout for data merge processing in seconds. As default no timeout. When 0 is set, it means no timeout.
 - SSL  
 Specify whether to perform SSL communication (on or off). This value will be the value used for nodes without SSL specification in the SVRNODE/SLVNODE section.
+- SSL_MIN_VER  
+Specify minimum SSL/TLS protocol version number by following values. If this value is not specified, using DEFAULT as default. This value can be specified only at GLOBAL section.  
+"DEFAULT" - TLS v1.0 or higher(default)  
+"SSLV3"   - SSL v3 or higher  
+"TLSV1.0" - TLS v1.0 or higher  
+"TLSV1.1" - TLS v1.1 or higher  
+"TLSV1.2" - TLS v1.2 or higher  
+"TLSV1.3" - TLS v1.3 or higher
 - SSL_VERIFY_PEER  
 When performing SSL communication, specify whether to check the client certificate of the connection source (on or off). This value will be the value used for the node without SSL_VERIFY_PEER specification in the SVRNODE/SLVNODE section.
 - CAPATH  
 For SSL communication, specify the file path or directory path of the CA certificate. This value will be the value used for the node without the CAPATH specification in the SVRNODE/SLVNODE section.
+- NSSDB_DIR
+When CHMPX is linked NSS library, you can specify this for NSSDB directory path. If this is not specified, /usr/pki/nssdb is used as default. This value can be specified only at GLOBAL section.
 - SERVER_CERT  
 For SSL communication, specify the file path of the server certificate. This value will be the value used for the node without the SERVER_CERT specification in the SVRNODE/SLVNODE section.
 - SERVER_PRIKEY  
