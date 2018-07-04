@@ -130,11 +130,24 @@ Socketプールが2以上指定されている場合に、余剰（待機）Sock
 - SSL  
 SSL通信を行うか否か（on/off）を指定します。  
 この値は、SVRNODE/SLVNODEセクションにてSSLの指定のないノードのために利用される値です。
+- SSL_MIN_VER  
+SSL/TLSの最低プロトコルバージョンを指定できます。未指定の場合は"DEFAULT"として動作します。  
+この値は、GLOBALセクションのみで指定できます。  
+"DEFAULT" - TLS v1.0以上(デフォルト)  
+"SSLV3" - SSL v3およびTLS v1.0以上  
+"TLSV1.0" - TLS v1.0以上  
+"TLSV1.1" - TLS v1.1以上  
+"TLSV1.2" - TLS v1.2以上  
+"TLSV1.3" - TLS v1.3以上
 - SSL_VERIFY_PEER  
 SSL通信を行う場合において、接続元のクライアント証明書の確認をするか否か（on/off）を指定します。  
 この値は、SVRNODE/SLVNODEセクションにてSSL_VERIFY_PEERの指定のないノードのために利用される値です。
 - CAPATH  
 SSL通信を行う場合において、CA証明書のファイルパスもしくはディレクトリパスを指定します。この値は、SVRNODE/SLVNODEセクションにてCAPATHの指定のないノードのために利用される値です。
+- NSSDB_DIR  
+CHMPXをNSSライブラリにリンクしている場合、NSSライブラリが使うNSSDBのディレクトリパスを指定することができます。  
+省略された場合には、/usr/pki/nssdb をデフォルトで使用します。（もしくはNSS_DIR環境変数で指定されたディレクトリ）  
+この値は、GLOBALセクションのみで指定できます。
 - SERVER_CERT  
 SSL通信を行う場合において、サーバー証明書のファイルパスを指定します。この値は、SVRNODE/SLVNODEセクションにてSERVER_CERTの指定のないノードのために利用される値です。
 - SERVER_PRIKEY  
